@@ -112,7 +112,7 @@ docker network create mon-reseau
 ### Lancer des conteneurs sur le réseau
 ```bash
 docker run -d --name db --network mon-reseau -e MYSQL_ROOT_PASSWORD=root mysql
-docker run -d --name pma --network mon-reseau -p 8081:80 phpmyadmin/phpmyadmin
+docker run -d --name pma --network mon-reseau -p 8081:80 -e PMA_HOST=db phpmyadmin/phpmyadmin
 ```
 
 👉 Accéder à [http://localhost:8081](http://localhost:8081)  
