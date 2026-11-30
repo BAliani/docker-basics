@@ -144,6 +144,8 @@ services:
       - mon-reseau
 
   phpmyadmin:
+    environment:
+      PMA_HOST: db
     image: phpmyadmin/phpmyadmin
     ports:
       - "8080:80"
